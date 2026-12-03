@@ -281,6 +281,10 @@
     position:absolute;right:6px;bottom:6px;font-family:var(--serif);font-size:10px;letter-spacing:.04em;
     background:rgba(29,21,18,.82);color:#f1e6cf;padding:1px 6px
   }
+  .still .srchost{
+    position:absolute;left:6px;top:6px;font-family:var(--mono);font-size:7px;font-weight:500;
+    letter-spacing:.16em;text-transform:uppercase;background:rgba(29,21,18,.78);color:#f1e6cf;padding:2px 6px
+  }
 
   .sc-foot{display:flex;align-items:center;gap:12px;margin-top:11px;flex-wrap:wrap}
   .sc-link{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.12em;color:#6b1d28;border-bottom:1px solid rgba(107,29,40,.45);padding-bottom:1px;white-space:nowrap;text-transform:uppercase}
@@ -637,6 +641,25 @@
   var TAG_EN = {'📢':'Notice','📣':'Event','⏰':'Reminder','📺':'Video','🎁':'Gift','여보세요':'Hello'};
   function tagEn(t){ var k = (t||'').trim(); return TAG_EN[k] || k; }
 
+  /* ---------- external link host label ---------- */
+  var HOST_EN = {
+    'youtube.com':'YOUTUBE', 'youtu.be':'YOUTUBE', 'ytimg.com':'YOUTUBE', 'instagram.com':'INSTAGRAM', 'cdninstagram.com':'INSTAGRAM',
+    'tiktok.com':'TIKTOK', 'naver.com':'NAVER', 'naver.me':'NAVER', 'pstatic.net':'NAVER', 'daum.net':'DAUM', 'daumcdn.net':'DAUM',
+    'genie.co.kr':'GENIE', 'twitter.com':'X', 'x.com':'X'
+  };
+  function hostKey(u){
+    if(!u) return '';
+    var h = '';
+    try { h = new URL(u, location.href).hostname.replace(/^www\./, '').replace(/^m\./, '').replace(/^vt\./, ''); } catch(e){ return ''; }
+    for(var k in HOST_EN){ if(h === k || h.slice(-(k.length+1)) === '.' + k) return HOST_EN[k]; }
+    if(h === 't.co') return '';
+    return h.split('.')[0].toUpperCase();
+  }
+  function thumbHost(p){
+    var byThumb = hostKey(p.thumb || p.card);
+    return byThumb || hostKey(p.link || p.url);
+  }
+
   /* ---------- lightbox ---------- */
   function lightbox(src){
     $('#lbImg').src = src; $('#lb').classList.add('on');
@@ -706,11 +729,19 @@
 
   function sceneHTML(p, idx){
     var has = p.photos && p.photos.length;
+    var thumb = has ? '' : (p.thumb || p.card || '');
     var h = '<article class="scene" data-md="' + p.md + '">';
     h += '<div class="sc-top"><span class="sc-no">SCENE NO. ' + pad(idx + 1) + '</span><span class="sc-rule"></span>' +
          '<span class="sc-when">' + mdDot(p.md) + ' · ' + p.time + '</span></div>';
     if(p.body) h += '<p class="sc-text' + (p.body.length > 300 ? ' clamp' : '') + '">' + esc(p.body) + '</p>';
     if(p.body && p.body.length > 300) h += '<button class="sc-more" data-more>Read more</button>';
+    if(thumb){
+      var host = thumbHost(p);
+      h += '<div class="stills n1 thumbcard">';
+      h += '<button class="still" data-src="' + esc(thumb) + '"><img src="' + esc(thumb) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest(\'.stills\').style.display=\'none\'" />' +
+           (host ? '<span class="srchost">' + esc(host) + '</span>' : '') + '</button>';
+      h += '</div>';
+    }
     if(has){
       var n = p.photos.length;
       var cap = n <= 4 ? n : 4;
