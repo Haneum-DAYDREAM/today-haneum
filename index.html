@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>TODAY HANEUM — Daily Archive</title>
+<meta name="description" content="An unofficial fan archive of JANG HANEUM (@haneum_Official) on X — today's line drawn as a theatre ticket, and the same day from years past staged below." />
+<meta name="theme-color" content="#0b0809" />
+<meta property="og:title" content="TODAY HANEUM — Daily Archive" />
+<meta property="og:description" content="Unofficial fan archive of JANG HANEUM (@haneum_Official) on X · Today's Line / Archive on Stage." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+KR:wght@300;400&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --night:#0b0809;
+    --night-2:#140d10;
+    --night-3:#1d1215;
+    --velvet:#6d1726;
+    --velvet-2:#4a0d18;
+    --velvet-3:#2b0710;
+    --wine:#8d2334;
+    --gold:#d4af6a;
+    --gold-2:#b89146;
+    --gold-3:#8a6a33;
+    --ivory:#f4ede0;
+    --ivory-2:#e7dbc5;
+    --paper:#f7f0e3;
+    --ink:#2a1d18;
+    --wine-ink:#6b1f2a;
+    --muted:#a08c74;
+    --muted-2:#7d6a58;
+    --rule:rgba(212,175,106,.22);
+    --rule-2:rgba(212,175,106,.11);
+    --serif:'Fraunces',Georgia,'Times New Roman',serif;
+    --display:'Fraunces',Georgia,serif;
+    --kr:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --drape:14px;
+    --st-ink:#e9dcc6;
+    --st-dim:#9b8873;
+    --st-gold:#d4af6a;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{background:#0b0809;-webkit-text-size-adjust:100%}
+  body{
+    font-family:var(--serif);
+    font-weight:400;
+    color:var(--ivory);
+    min-height:100vh;
+    background:#0b0809;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:-.005em;
+  }
+  body::before{
+    content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(130% 42% at 50% -8%, #341017 0%, #1b0b0f 32%, transparent 62%),
+      radial-gradient(90% 48% at 50% 108%, #24100f 0%, transparent 62%),
+      linear-gradient(180deg,#0e090b 0%, #0b0809 42%, #090607 100%);
+  }
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+  :focus-visible{outline:1px solid rgba(212,175,106,.7);outline-offset:3px}
+  .sc-text:focus-visible{outline-offset:1px}
+  ::selection{background:rgba(212,175,106,.26);color:#fff}
+  .wrap{max-width:680px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+  /* ================= side drapes (page frame) ================= */
+  .drape{
+    position:fixed;top:0;bottom:0;width:var(--drape);z-index:1;pointer-events:none;
+    background:
+      linear-gradient(90deg, rgba(0,0,0,.55), transparent 26%, transparent 74%, rgba(0,0,0,.55)),
+      repeating-linear-gradient(90deg,
+        #24060d 0px, #3b0a14 5px, #5a1120 10px, #7a1b2c 14px,
+        #5d1221 18px, #360912 23px, #22050c 27px);
+    background-size:auto, 27px 100%;
+  }
+  .drape.l{left:0;box-shadow:inset -1px 0 0 rgba(212,175,106,.16), 10px 0 30px -14px rgba(0,0,0,.9)}
+  .drape.r{right:0;box-shadow:inset 1px 0 0 rgba(212,175,106,.16), -10px 0 30px -14px rgba(0,0,0,.9)}
+  .drape.l::after,.drape.r::after{
+    content:'';position:absolute;top:0;bottom:0;width:1px;
+    background:linear-gradient(180deg, transparent, rgba(212,175,106,.4) 12%, rgba(212,175,106,.18) 60%, transparent);
+  }
+  .drape.l::after{right:3px}
+  .drape.r::after{left:3px}
+
+  /* ================= top valance ================= */
+  .valance{position:relative;z-index:3;height:82px;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.55))}
+  .valance svg{display:block;width:100%;height:100%}
+
+  /* ================= hero ================= */
+  .hero{position:relative;padding:38px 0 22px;text-align:center;overflow:hidden}
+  .hero::before{
+    content:'';position:absolute;left:50%;top:-160px;transform:translateX(-50%);
+    width:min(620px,120%);height:520px;pointer-events:none;
+    background:radial-gradient(50% 50% at 50% 50%, rgba(255,199,132,.13), rgba(255,170,95,.04) 46%, transparent 72%);
+  }
+  .hero-in{position:relative;z-index:1}
+  .orn{display:flex;align-items:center;justify-content:center;gap:11px;margin:0 auto}
+  .orn i{display:block;height:1px;width:34px;background:linear-gradient(90deg,transparent,rgba(212,175,106,.65))}
+  .orn i:last-child{background:linear-gradient(90deg,rgba(212,175,106,.65),transparent)}
+  .orn span{font-size:5px;color:var(--gold);letter-spacing:.2em;transform:translateY(-.5px)}
+  .orn.sm i{width:22px}
+  .orn.sm span{font-size:4px;opacity:.8}
+  .theatre{
+    margin:16px 0 0;font-family:var(--display);font-weight:600;font-size:8.5px;
+    letter-spacing:.34em;text-transform:uppercase;color:var(--gold-2);padding-left:.34em
+  }
+  .theatre b{font-weight:700;color:var(--gold);letter-spacing:.34em}
+  .hero h1{
+    margin:13px 0 0;font-family:var(--serif);font-weight:700;text-transform:uppercase;
+    font-size:clamp(24px,6.6vw,38px);line-height:1.18;letter-spacing:.08em;color:var(--ivory);
+    padding-left:.08em;font-optical-sizing:auto;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(178deg,#f0d49c 8%,#d4af6a 46%,#a97f38 96%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--gold);
+  }
+  .tagline{
+    margin:13px 0 0;font-family:var(--mono);font-size:7.5px;font-weight:400;
+    letter-spacing:.32em;text-transform:uppercase;color:var(--muted-2)
+  }
+  .hero .orn.sm{margin-top:18px}
+  .hero .date{
+    margin:13px 0 0;font-family:var(--mono);font-size:8.5px;letter-spacing:.3em;
+    color:var(--gold-2);text-transform:uppercase
+  }
+
+  /* ================= section heads ================= */
+  section.panel{padding:20px 0 4px;scroll-margin-top:24px}
+  .p-head{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .p-head h2{margin:0;font-family:var(--display);font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;line-height:1.5;color:var(--ivory);padding-left:.26em}
+  .p-head .kick{
+    margin:0 0 5px;font-family:var(--mono);font-size:7.5px;font-weight:400;letter-spacing:.34em;
+    text-transform:uppercase;color:var(--gold-2)
+  }
+  .p-rule{flex:1;height:1px;background:linear-gradient(90deg,rgba(212,175,106,.28),rgba(212,175,106,0));margin-left:2px}
+
+  /* ================= controls ================= */
+  .thenbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+  .daychips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{
+    font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;padding:8px 12px;
+    border:1px solid rgba(212,175,106,.28);color:#cdb994;background:rgba(255,255,255,.014);
+    transition:background .2s,border-color .2s,color .2s;white-space:nowrap
+  }
+  .chip:hover{border-color:rgba(212,175,106,.6);background:rgba(212,175,106,.07)}
+  .chip.on{
+    background:linear-gradient(180deg,#e3c489,#c9a45c);color:#2b1409;border-color:#e3c489;
+    box-shadow:0 6px 16px -10px rgba(212,175,106,.8)
+  }
+  .datepick{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);font-family:var(--mono);font-weight:500}
+  .datepick input{
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.02em;color:#e0cdae;
+    background:rgba(255,255,255,.03);border:1px solid rgba(212,175,106,.3);
+    padding:7px 8px;outline:none;color-scheme:dark
+  }
+  .datepick input:focus{border-color:rgba(212,175,106,.7)}
+
+  /* ================= proscenium (digital theatre) ================= */
+  .prosc{
+    position:relative;overflow:hidden;isolation:isolate;
+    border:1px solid rgba(212,175,106,.48);
+    box-shadow:0 46px 80px -46px rgba(0,0,0,1), inset 0 0 60px -30px #000;
+    background:
+      radial-gradient(62% 30% at 50% 0%, rgba(255,194,124,.15), rgba(255,170,95,.045) 52%, transparent 76%),
+      radial-gradient(100% 40% at 50% 112%, rgba(126,28,42,.22), transparent 70%),
+      linear-gradient(180deg,#160f12 0%, #0d090a 38%, #080607 100%);
+  }
+  .prosc::before{
+    content:'';position:absolute;inset:9px;border:1px solid rgba(212,175,106,.16);
+    pointer-events:none;z-index:4
+  }
+  .prosc .beam{
+    position:absolute;left:0;right:0;top:0;height:82%;z-index:0;pointer-events:none;
+    background:radial-gradient(50% 100% at 50% 0%, rgba(255,205,140,.1), rgba(255,180,100,.03) 46%, transparent 76%);
+    -webkit-mask-image:linear-gradient(180deg,#000,transparent 84%);
+    clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);
+    filter:blur(58px)
+  }
+  .prosc .curtain{
+    position:absolute;top:0;bottom:0;width:var(--curtain,14px);z-index:3;pointer-events:none;
+    background:
+      linear-gradient(90deg, rgba(0,0,0,.6), transparent 30%, transparent 70%, rgba(0,0,0,.6)),
+      repeating-linear-gradient(90deg,
+        #24060d 0px, #3d0b15 4px, #5e1221 9px, #7d1d2e 13px,
+        #5a1120 17px, #330810 22px, #20050b 25px);
+    background-size:auto, 25px 100%;
+  }
+  .prosc .curtain.l{left:0;box-shadow:inset -1px 0 0 rgba(212,175,106,.22), 12px 0 28px -14px #000}
+  .prosc .curtain.r{right:0;box-shadow:inset 1px 0 0 rgba(212,175,106,.22), -12px 0 28px -14px #000}
+  .prosc .curtain.l::after,.prosc .curtain.r::after{
+    content:'';position:absolute;top:0;bottom:0;width:1px;
+    background:linear-gradient(180deg,rgba(212,175,106,.35),rgba(212,175,106,.1) 55%,transparent)
+  }
+  .prosc .curtain.l::after{right:4px}
+  .prosc .curtain.r::after{left:4px}
+  .prosc .valance-in{position:absolute;left:0;right:0;top:0;height:46px;z-index:3;pointer-events:none;filter:drop-shadow(0 6px 12px rgba(0,0,0,.6))}
+  .prosc .valance-in svg{display:block;width:100%;height:100%}
+
+  .stage{position:relative;z-index:1;padding:calc(46px + 22px) 24px 44px;color:var(--st-ink)}
+
+  .st-top{display:flex;align-items:center;gap:10px}
+  .st-k{font-family:var(--mono);font-size:7.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--st-gold);white-space:nowrap}
+  .st-rule{flex:1;height:1px;background:linear-gradient(90deg,rgba(212,175,106,.42),rgba(212,175,106,.04))}
+  .st-mode{font-family:var(--mono);font-size:7.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#e6cf9f;white-space:nowrap}
+  .st-sub{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:11px}
+  .st-stats{font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--st-dim)}
+  .st-redraw{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+    color:#e9d5ab;border:1px solid rgba(212,175,106,.4);padding:6px 10px;
+    background:rgba(212,175,106,.05);transition:background .2s,border-color .2s
+  }
+  .st-redraw:hover{background:rgba(212,175,106,.12);border-color:rgba(212,175,106,.7)}
+
+  .act{margin-top:26px}
+  .act:first-of-type{margin-top:24px}
+  .act-head{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(212,175,106,.2);flex-wrap:wrap}
+  .act-no{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--st-dim)}
+  .act-year{font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:.04em;line-height:.95;color:#f1e3c8}
+  .act-ago{font-family:var(--serif);font-style:italic;font-weight:500;font-size:11px;color:#c8a163;letter-spacing:.04em}
+  .act-cnt{margin-left:auto;font-family:var(--mono);font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--st-dim);white-space:nowrap}
+
+  .scene{
+    position:relative;padding:17px 16px 15px;margin:0 0 12px;
+    color:#1d1512;
+    border:1px solid rgba(155,116,45,.55);
+    background:
+      radial-gradient(150% 90% at 6% -12%, rgba(255,255,255,.5), transparent 56%),
+      repeating-linear-gradient(180deg, rgba(122,94,50,.042) 0 1px, transparent 1px 5px),
+      linear-gradient(168deg,#f6eeda 0%,#f2e7cf 48%,#ecdfc3 100%);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.5), inset 0 0 46px rgba(155,116,45,.08), 0 16px 28px -24px #000;
+  }
+  .scene::after{content:'';position:absolute;inset:5px;border:1px solid rgba(155,116,45,.26);pointer-events:none}
+  .scene:last-child{margin-bottom:0}
+  .sc-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .sc-no{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.2em;color:#6b1d28;white-space:nowrap}
+  .sc-rule{flex:1;height:1px;background-image:repeating-linear-gradient(90deg,rgba(155,116,45,.45) 0 3px,transparent 3px 8px)}
+  .sc-when{font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;color:#6e5a46;white-space:nowrap}
+
+  .sc-text{
+    margin:0;font-family:var(--kr);font-size:13px;line-height:1.95;font-weight:300;color:#1d1512;
+    white-space:pre-wrap;word-break:keep-all;overflow-wrap:break-word;letter-spacing:-.005em
+  }
+  .sc-text.clamp{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+  .sc-text:empty{display:none}
+  .sc-more{
+    margin-top:9px;font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.18em;
+    text-transform:uppercase;color:#6b1d28;border-bottom:1px solid rgba(107,29,40,.5);padding-bottom:1px
+  }
+
+  .stills{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+  .stills.n1{grid-template-columns:1fr}
+  .still{
+    position:relative;width:100%;height:auto;overflow:hidden;padding:0;
+    background:#e9dcc2;
+    box-shadow:0 0 0 1px rgba(155,116,45,.5), 0 14px 24px -22px rgba(29,21,18,.7)
+  }
+  .still img{width:100%;height:100%;object-fit:cover;display:block;opacity:.96}
+  .stills.n1 .still,
+  .stills.n3 .still:first-child{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;max-height:460px;background:transparent;box-shadow:none;overflow:visible
+  }
+  .stills.n1 .still img,
+  .stills.n3 .still:first-child img{
+    width:auto;max-width:100%;height:auto;max-height:460px;object-fit:contain;
+    box-shadow:0 0 0 1px rgba(155,116,45,.5), 0 14px 24px -22px rgba(29,21,18,.7)
+  }
+  .stills.n2 .still,.stills.n3 .still:not(:first-child),.stills.n4 .still{aspect-ratio:4/5}
+  .stills.n3 .still:first-child{grid-column:1 / -1}
+  .still .cnt{
+    position:absolute;right:6px;bottom:6px;font-family:var(--serif);font-size:10px;letter-spacing:.04em;
+    background:rgba(29,21,18,.82);color:#f1e6cf;padding:1px 6px
+  }
+
+  .sc-foot{display:flex;align-items:center;gap:12px;margin-top:11px;flex-wrap:wrap}
+  .sc-mood{font-family:var(--serif);font-style:italic;font-weight:500;font-size:9.5px;letter-spacing:.04em;color:#6e5a46}
+  .sc-mood::before{content:'— '}
+  .sc-link{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.12em;color:#6b1d28;border-bottom:1px solid rgba(107,29,40,.45);padding-bottom:1px;white-space:nowrap;text-transform:uppercase}
+  .sc-rt{
+    font-family:var(--mono);font-size:7px;letter-spacing:.12em;text-transform:uppercase;color:#7a5a2a;
+    border:1px solid rgba(155,116,45,.38);padding:2px 5px
+  }
+
+  .sc-empty{padding:46px 0 28px;text-align:center}
+  .se-k{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--st-dim)}
+  .se-md{margin-top:13px;font-family:var(--serif);font-size:34px;font-weight:600;letter-spacing:.06em;color:rgba(233,220,198,.3);line-height:1}
+  .se-md.sm{font-size:17px;letter-spacing:.1em}
+
+  .near{margin-top:24px;padding-top:16px;border-top:1px solid rgba(212,175,106,.14)}
+  .near-k{font-family:var(--mono);font-size:7.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--st-dim);margin-bottom:11px}
+  .near-chips{display:flex;gap:6px;flex-wrap:wrap}
+  .nchip{
+    font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;color:#e3d2b4;
+    border:1px solid rgba(212,175,106,.26);background:rgba(255,255,255,.02);
+    padding:7px 10px;transition:background .2s,border-color .2s
+  }
+  .nchip:hover{background:rgba(212,175,106,.1);border-color:rgba(212,175,106,.55)}
+  .nchip span{font-family:var(--mono);font-size:7.5px;letter-spacing:.12em;color:var(--st-dim);margin-left:7px}
+  .nchip.on{border-color:var(--gold);color:#fff}
+
+  @keyframes sceneIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  @keyframes lit{0%{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5), 0 0 0 2px rgba(155,116,45,.75), 0 16px 28px -24px #000}100%{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5), 0 0 0 2px rgba(155,116,45,0), 0 16px 28px -24px #000}}
+  .scene.lit{animation:lit 1.6s ease}
+  .act{animation:sceneIn .5s cubic-bezier(.16,1,.3,1) both}
+
+  /* ================= schedule ================= */
+  .sched{margin-top:20px;padding-top:13px;border-top:1px solid rgba(212,175,106,.16)}
+  .sched-k{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--st-dim);margin-bottom:9px}
+  .sched-grid{display:grid;grid-template-columns:repeat(7,1fr);border-top:1px solid rgba(212,175,106,.12);border-bottom:1px solid rgba(212,175,106,.12)}
+  .sday{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:9px 0 8px;border-left:1px solid rgba(212,175,106,.08)}
+  .sday:first-child{border-left:0}
+  .sday .dow{font-family:var(--mono);font-size:7px;letter-spacing:.12em;color:var(--st-dim);opacity:.8}
+  .sday .md{font-family:var(--mono);font-size:8.5px;letter-spacing:.01em;color:rgba(233,220,198,.34)}
+  .sday .cnt{font-family:var(--mono);font-size:10px;line-height:1;color:rgba(233,220,198,.24)}
+  .sday.has .md{color:#ecdfc7}
+  .sday.has .cnt{color:#d8b673}
+  .sday.has{cursor:pointer;transition:background .2s}
+  .sday.has:hover{background:rgba(212,175,106,.08)}
+  .sday.today .dow{color:#e6c88b;opacity:1}
+  .sday.today::before{content:'';position:absolute;top:-1px;left:22%;right:22%;height:1px;background:#d8b673}
+
+  /* ================= program foot ================= */
+  .program{margin:52px 0 0;padding:30px 0 12px;border-top:1px solid rgba(212,175,106,.16);text-align:center}
+  .program .pk{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:rgba(212,175,106,.55)}
+  .program .credit{margin:13px 0 0;font-family:var(--serif);font-size:10.5px;letter-spacing:.18em;color:#a08c74}
+  .program .credit b{font-weight:500;color:#c8ab7c;letter-spacing:.12em}
+  .program .note{margin:10px auto 0;max-width:420px;font-family:var(--mono);font-size:8.5px;line-height:2;font-weight:400;letter-spacing:.04em;color:#7c6a58;word-break:keep-all;overflow-wrap:break-word}
+  .program .sig{display:block;margin-top:16px;font-family:var(--mono);font-size:7.5px;letter-spacing:.3em;color:rgba(212,175,106,.45)}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(6,4,5,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:18px}
+  .lb.on{display:flex}
+  .lb img{max-width:100%;max-height:88vh;box-shadow:0 0 0 1px rgba(212,175,106,.4), 0 30px 70px -20px #000}
+
+  @media (min-width:560px){ :root{--drape:26px} }
+  @media (min-width:760px){
+    .valance{height:104px}
+    .hero{padding:52px 0 28px}
+    .hero h1{font-size:38px}
+    .theatre{font-size:9.5px}
+    .tagline{font-size:8px}
+    .p-head h2{font-size:13px}
+    .sc-text{font-size:13.5px}
+    .stage{padding-left:44px;padding-right:44px}
+    .prosc .curtain{--curtain:28px}
+    .prosc .valance-in{height:54px}
+    .stage{padding-top:calc(54px + 24px)}
+  }
+  @media (min-width:900px){ :root{--drape:52px} }
+  @media (max-width:400px){
+    .wrap{padding:0 18px}
+    :root{--drape:12px}
+    .valance{height:74px}
+    .hero{padding:30px 0 20px}
+    .theatre{font-size:8px;letter-spacing:.28em}
+    .hero h1{font-size:clamp(22px,6.4vw,26px);letter-spacing:.08em}
+    .tagline{font-size:7px;letter-spacing:.28em}
+    .p-head h2{font-size:11px;letter-spacing:.22em}
+    .stage{padding:58px 20px 38px}
+    .prosc .curtain{--curtain:11px}
+    .prosc .valance-in{height:40px}
+    .stage{padding-top:calc(40px + 20px)}
+    .act-year{font-size:21px}
+    .sc-text{font-size:13px;line-height:1.9}
+    .stills{gap:7px;margin-top:12px}
+    .chip{padding:7px 10px;font-size:9px;letter-spacing:.14em}
+    .datepick{font-size:8px;gap:7px}
+    .datepick input{font-size:9px;padding:6px 7px}
+    .st-stats{font-size:8px;letter-spacing:.1em}
+  }
+  @media (max-width:360px){
+    .wrap{padding:0 14px}
+    .hero h1{font-size:21px;letter-spacing:.06em}
+    .theatre{font-size:7.5px;letter-spacing:.24em}
+    .stage{padding:52px 16px 34px;padding-top:calc(38px + 18px)}
+    .prosc .valance-in{height:38px}
+    .prosc .curtain{--curtain:9px}
+    .sc-top{gap:7px}
+    .sc-no{letter-spacing:.14em;font-size:7.5px}
+    .sday .dow{font-size:6.5px;letter-spacing:.04em}
+    .sday .md{font-size:7.5px;letter-spacing:-.02em}
+    .sday .cnt{font-size:9px}
+    .st-stats{font-size:7.5px;letter-spacing:.08em}
+    .sc-text{font-size:12.5px}
+    .sc-when{font-size:8px;letter-spacing:.05em}
+    .act-cnt{font-size:7px;letter-spacing:.1em}
+    .chip{font-size:8px;padding:7px 9px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  }
+</style>
+</head>
+<body>
+
+<div class="drape l" aria-hidden="true"></div>
+<div class="drape r" aria-hidden="true"></div>
+
+<div class="valance" aria-hidden="true">
+<svg viewBox="0 0 1200 128" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="vt-vel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78202f"/>
+      <stop offset=".3" stop-color="#5e1322"/>
+      <stop offset=".72" stop-color="#450e19"/>
+      <stop offset="1" stop-color="#2a0710"/>
+    </linearGradient>
+    <linearGradient id="vt-fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset=".24" stop-color="#fff" stop-opacity=".02"/>
+      <stop offset=".48" stop-color="#000" stop-opacity=".16"/>
+      <stop offset=".68" stop-color="#000" stop-opacity=".03"/>
+      <stop offset=".86" stop-color="#fff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="vt-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".58"/>
+      <stop offset=".42" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="vt-braid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a33"/><stop offset=".5" stop-color="#e3c489"/><stop offset="1" stop-color="#8a6a33"/>
+    </linearGradient>
+    <pattern id="vt-pleat" width="42" height="128" patternUnits="userSpaceOnUse">
+      <rect width="42" height="128" fill="url(#vt-fold)"/>
+    </pattern>
+    <clipPath id="vt-clip">
+      <path d="M0,0 H1200 V70 C1148.0,124 1052.0,124 1000.0,70 C948.0,124 852.0,124 800.0,70 C748.0,124 652.0,124 600.0,70 C548.0,124 452.0,124 400.0,70 C348.0,124 252.0,124 200.0,70 C148.0,124 52.0,124 0.0,70 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#vt-clip)">
+    <rect width="1200" height="128" fill="url(#vt-vel)"/>
+    <rect width="1200" height="128" fill="url(#vt-pleat)"/>
+    <rect width="1200" height="128" fill="url(#vt-shade)"/>
+  </g>
+  <path d="M0,0 H1200 V70 C1148.0,124 1052.0,124 1000.0,70 C948.0,124 852.0,124 800.0,70 C748.0,124 652.0,124 600.0,70 C548.0,124 452.0,124 400.0,70 C348.0,124 252.0,124 200.0,70 C148.0,124 52.0,124 0.0,70 Z" fill="none" stroke="url(#vt-braid)" stroke-opacity=".55" stroke-width="1.2"/>
+  <path d="M1200,70.0L1200,79.0 M1193,76.4L1193,85.4 M1187,82.0L1187,91.0 M1180,86.8L1180,95.8 M1173,91.0L1173,100.0 M1167,94.7L1167,103.7 M1160,97.9L1160,106.9 M1153,100.7L1153,109.7 M1147,103.1L1147,112.1 M1140,105.1L1140,114.1 M1133,106.8L1133,115.8 M1127,108.1L1127,117.1 M1120,109.2L1120,118.2 M1113,109.9L1113,118.9 M1107,110.4L1107,119.4 M1100,110.5L1100,119.5 M1093,110.4L1093,119.4 M1087,109.9L1087,118.9 M1080,109.2L1080,118.2 M1073,108.1L1073,117.1 M1067,106.8L1067,115.8 M1060,105.1L1060,114.1 M1053,103.1L1053,112.1 M1047,100.7L1047,109.7 M1040,97.9L1040,106.9 M1033,94.7L1033,103.7 M1027,91.0L1027,100.0 M1020,86.8L1020,95.8 M1013,82.0L1013,91.0 M1007,76.4L1007,85.4 M1000,70.0L1000,79.0 M1000,70.0L1000,79.0 M993,76.4L993,85.4 M987,82.0L987,91.0 M980,86.8L980,95.8 M973,91.0L973,100.0 M967,94.7L967,103.7 M960,97.9L960,106.9 M953,100.7L953,109.7 M947,103.1L947,112.1 M940,105.1L940,114.1 M933,106.8L933,115.8 M927,108.1L927,117.1 M920,109.2L920,118.2 M913,109.9L913,118.9 M907,110.4L907,119.4 M900,110.5L900,119.5 M893,110.4L893,119.4 M887,109.9L887,118.9 M880,109.2L880,118.2 M873,108.1L873,117.1 M867,106.8L867,115.8 M860,105.1L860,114.1 M853,103.1L853,112.1 M847,100.7L847,109.7 M840,97.9L840,106.9 M833,94.7L833,103.7 M827,91.0L827,100.0 M820,86.8L820,95.8 M813,82.0L813,91.0 M807,76.4L807,85.4 M800,70.0L800,79.0 M800,70.0L800,79.0 M793,76.4L793,85.4 M787,82.0L787,91.0 M780,86.8L780,95.8 M773,91.0L773,100.0 M767,94.7L767,103.7 M760,97.9L760,106.9 M753,100.7L753,109.7 M747,103.1L747,112.1 M740,105.1L740,114.1 M733,106.8L733,115.8 M727,108.1L727,117.1 M720,109.2L720,118.2 M713,109.9L713,118.9 M707,110.4L707,119.4 M700,110.5L700,119.5 M693,110.4L693,119.4 M687,109.9L687,118.9 M680,109.2L680,118.2 M673,108.1L673,117.1 M667,106.8L667,115.8 M660,105.1L660,114.1 M653,103.1L653,112.1 M647,100.7L647,109.7 M640,97.9L640,106.9 M633,94.7L633,103.7 M627,91.0L627,100.0 M620,86.8L620,95.8 M613,82.0L613,91.0 M607,76.4L607,85.4 M600,70.0L600,79.0 M600,70.0L600,79.0 M593,76.4L593,85.4 M587,82.0L587,91.0 M580,86.8L580,95.8 M573,91.0L573,100.0 M567,94.7L567,103.7 M560,97.9L560,106.9 M553,100.7L553,109.7 M547,103.1L547,112.1 M540,105.1L540,114.1 M533,106.8L533,115.8 M527,108.1L527,117.1 M520,109.2L520,118.2 M513,109.9L513,118.9 M507,110.4L507,119.4 M500,110.5L500,119.5 M493,110.4L493,119.4 M487,109.9L487,118.9 M480,109.2L480,118.2 M473,108.1L473,117.1 M467,106.8L467,115.8 M460,105.1L460,114.1 M453,103.1L453,112.1 M447,100.7L447,109.7 M440,97.9L440,106.9 M433,94.7L433,103.7 M427,91.0L427,100.0 M420,86.8L420,95.8 M413,82.0L413,91.0 M407,76.4L407,85.4 M400,70.0L400,79.0 M400,70.0L400,79.0 M393,76.4L393,85.4 M387,82.0L387,91.0 M380,86.8L380,95.8 M373,91.0L373,100.0 M367,94.7L367,103.7 M360,97.9L360,106.9 M353,100.7L353,109.7 M347,103.1L347,112.1 M340,105.1L340,114.1 M333,106.8L333,115.8 M327,108.1L327,117.1 M320,109.2L320,118.2 M313,109.9L313,118.9 M307,110.4L307,119.4 M300,110.5L300,119.5 M293,110.4L293,119.4 M287,109.9L287,118.9 M280,109.2L280,118.2 M273,108.1L273,117.1 M267,106.8L267,115.8 M260,105.1L260,114.1 M253,103.1L253,112.1 M247,100.7L247,109.7 M240,97.9L240,106.9 M233,94.7L233,103.7 M227,91.0L227,100.0 M220,86.8L220,95.8 M213,82.0L213,91.0 M207,76.4L207,85.4 M200,70.0L200,79.0 M200,70.0L200,79.0 M193,76.4L193,85.4 M187,82.0L187,91.0 M180,86.8L180,95.8 M173,91.0L173,100.0 M167,94.7L167,103.7 M160,97.9L160,106.9 M153,100.7L153,109.7 M147,103.1L147,112.1 M140,105.1L140,114.1 M133,106.8L133,115.8 M127,108.1L127,117.1 M120,109.2L120,118.2 M113,109.9L113,118.9 M107,110.4L107,119.4 M100,110.5L100,119.5 M93,110.4L93,119.4 M87,109.9L87,118.9 M80,109.2L80,118.2 M73,108.1L73,117.1 M67,106.8L67,115.8 M60,105.1L60,114.1 M53,103.1L53,112.1 M47,100.7L47,109.7 M40,97.9L40,106.9 M33,94.7L33,103.7 M27,91.0L27,100.0 M20,86.8L20,95.8 M13,82.0L13,91.0 M7,76.4L7,85.4 M0,70.0L0,79.0" fill="none" stroke="#d4af6a" stroke-opacity=".38" stroke-width="1.1"/>
+  <g transform="translate(200.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(400.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(600.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(800.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(1000.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+</svg>
+</div>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-in">
+      <div class="orn"><i></i><span>◆</span><i></i></div>
+      <p class="theatre">Grand <b>Playhouse</b> · Seoul</p>
+      <h1>Today <em>Haneum</em></h1>
+      <p class="tagline">Daily Archive · Programme 2026</p>
+      <div class="orn sm"><i></i><span>◆</span><i></i></div>
+      <p class="date" id="todayLabel">TODAY</p>
+    </div>
+  </section>
+
+  <section class="panel" id="then">
+    <div class="p-head">
+      <div>
+        <p class="kick">Digital Theatre</p>
+        <h2>Archive on Stage</h2>
+      </div>
+      <span class="p-rule"></span>
+    </div>
+
+    <div class="thenbar">
+      <div class="daychips" id="dayChips"></div>
+      <label class="datepick">Date <input type="date" id="datePick" /></label>
+    </div>
+
+    <div class="prosc">
+      <div class="beam" aria-hidden="true"></div>
+      <div class="curtain l" aria-hidden="true"></div>
+      <div class="curtain r" aria-hidden="true"></div>
+      <div class="valance-in" aria-hidden="true">
+        <svg viewBox="0 0 1200 128" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="vs-vel" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6e1929"/>
+              <stop offset=".42" stop-color="#52101d"/>
+              <stop offset="1" stop-color="#27070e"/>
+            </linearGradient>
+            <linearGradient id="vs-fold" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity=".1"/>
+              <stop offset=".24" stop-color="#fff" stop-opacity=".02"/>
+              <stop offset=".48" stop-color="#000" stop-opacity=".18"/>
+              <stop offset=".68" stop-color="#000" stop-opacity=".03"/>
+              <stop offset=".86" stop-color="#fff" stop-opacity=".05"/>
+              <stop offset="1" stop-color="#000" stop-opacity=".16"/>
+            </linearGradient>
+            <pattern id="vs-pleat" width="38" height="128" patternUnits="userSpaceOnUse">
+              <rect width="38" height="128" fill="url(#vs-fold)"/>
+            </pattern>
+            <clipPath id="vs-clip">
+              <path d="M0,0 H1200 V70 C1148.0,124 1052.0,124 1000.0,70 C948.0,124 852.0,124 800.0,70 C748.0,124 652.0,124 600.0,70 C548.0,124 452.0,124 400.0,70 C348.0,124 252.0,124 200.0,70 C148.0,124 52.0,124 0.0,70 Z"/>
+            </clipPath>
+          </defs>
+          <g clip-path="url(#vs-clip)">
+            <rect width="1200" height="128" fill="url(#vs-vel)"/>
+            <rect width="1200" height="128" fill="url(#vs-pleat)"/>
+          </g>
+          <path d="M0,0 H1200 V70 C1148.0,124 1052.0,124 1000.0,70 C948.0,124 852.0,124 800.0,70 C748.0,124 652.0,124 600.0,70 C548.0,124 452.0,124 400.0,70 C348.0,124 252.0,124 200.0,70 C148.0,124 52.0,124 0.0,70 Z" fill="none" stroke="#c9a45c" stroke-opacity=".42" stroke-width="1.1"/>
+  <g transform="translate(200.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(400.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(600.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(800.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+  <g transform="translate(1000.0,70)" fill="#c9a45c">
+    <circle r="3.4"/>
+    <path d="M0,3.5 V12" stroke="#b89146" stroke-width="1.1"/>
+    <path d="M-3.6,11 h7.2 l2.2,9.5 h-11.6 Z"/>
+    <path d="M-5.4,20.5 h10.8 l3.4,16 h-17.6 Z" opacity=".88"/>
+    <path d="M-4,25 h8 M-4.5,30 h9" stroke="#8a6a33" stroke-width=".7" opacity=".8"/>
+    <path d="M-8.8,36.5 h17.6" stroke="#e3c489" stroke-width=".9" opacity=".8"/>
+  </g>
+        </svg>
+      </div>
+      <div class="stage" id="thenBody"></div>
+    </div>
+  </section>
+
+  <footer class="program">
+    <div class="pk">Programme</div>
+    <p class="credit"><b>@haneum_Official</b> · <span id="progYears">2023 — 2026</span></p>
+    <p class="note">An unofficial fan archive. Every line and photograph belongs to JANG HANEUM on X.</p>
+    <span class="sig">TODAY HANEUM · SEOUL</span>
+  </footer>
+</main>
+
+<div class="lb" id="lb"><img alt="" id="lbImg" /></div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  "use strict";
+  var D = window.HANEUM_DATA || {posts:[], total:0};
+  var POSTS = D.posts;
+  var $ = function(s){ return document.querySelector(s); };
+
+  /* ---------- date helpers ---------- */
+  var now = new Date();
+  var yyyy = now.getFullYear(), mm = now.getMonth()+1, dd = now.getDate();
+  var pad = function(n){ return (n<10?'0':'')+n; };
+  var todayMD = pad(mm)+'-'+pad(dd);
+  var todayKey = yyyy+'-'+pad(mm)+'-'+pad(dd);
+  var EN = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+  var ROMAN = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+
+  $('#todayLabel').textContent = yyyy + '. ' + pad(mm) + '. ' + pad(dd) + ' · ' + EN[now.getDay()];
+
+  function fmt(d){ return d.slice(0,4) + '.' + d.slice(5,7) + '.' + d.slice(8,10); }
+  function mdDot(md){ return md.slice(0,2) + '.' + md.slice(3,5); }
+  function agoOf(y){ var n = yyyy - y; return n<=0 ? 'This Year' : n===1 ? '1 Year Ago' : n + ' Years Ago'; }
+  function actNo(n){ return 'ACT ' + (ROMAN[n-1] || n); }
+
+  /* ---------- archive credit (quiet, footer only) ---------- */
+  var range = D.range || ['', ''];
+  if(range[0] && range[1]){
+    $('#progYears').textContent = range[0].slice(0,4) + ' — ' + range[1].slice(0,4);
+  }
+
+  function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+  /* ---------- stage labels in English ---------- */
+  var MOOD_EN = {
+    '반짝이는 무대':'A Glittering Stage', '느린 하루':'A Slow Day', '다정한 하루':'A Tender Day',
+    '맑은 하루':'A Clear Day', '담백한 하루':'A Plain Day', '설레는 하루':'A Thrilling Day',
+    '한음이 같은 하루':"Haneum's Kind of Day", '차분한 안내':'A Quiet Notice', '조용한 하루':'A Quiet Day',
+    '두근거리는 하루':'A Pounding Day', '기록하는 하루':'A Day on Record', '움직이는 하루':'A Moving Day',
+    '반짝이는 하루':'A Sparkling Day', '행복한 하루':'A Happy Day', '노래하는 하루':'A Singing Day',
+    '달콤한 하루':'A Sweet Day', '몽글한 하루':'A Soft Day', '꿈결 같은 하루':'A Dreamlike Day',
+    '겨울 같은 하루':'A Winter Day', '그리운 하루':'A Longing Day', '햇살 같은 하루':'A Sunlit Day'
+  };
+  function moodEn(m){ var k = (m||'').trim(); return MOOD_EN[k] || k; }
+  var TAG_EN = {'📢':'Notice','📣':'Event','⏰':'Reminder','📺':'Video','🎁':'Gift','여보세요':'Hello'};
+  function tagEn(t){ var k = (t||'').trim(); return TAG_EN[k] || k; }
+
+  /* ---------- lightbox ---------- */
+  function lightbox(src){
+    $('#lbImg').src = src; $('#lb').classList.add('on');
+  }
+  $('#lb').addEventListener('click', function(){ $('#lb').classList.remove('on'); });
+
+  /* ---------- THEN : digital theatre ---------- */
+  var byMD = {};
+  POSTS.forEach(function(p){ (byMD[p.md] = byMD[p.md] || []).push(p); });
+  var PAST = POSTS.filter(function(p){ return p.year < yyyy; });
+
+  var host = $('#thenBody');
+  var state = {mode:'today'};
+
+  function collect(mds){
+    var out = [];
+    mds.forEach(function(md){
+      (byMD[md] || []).forEach(function(p){ if(p.year < yyyy) out.push(p); });
+    });
+    return out;
+  }
+
+  function weekDays(){
+    var out = [];
+    var shift = (now.getDay() === 0 ? -6 : 1 - now.getDay());
+    for(var i=0; i<7; i++){
+      var t = new Date(yyyy, mm-1, dd + shift + i);
+      out.push(pad(t.getMonth()+1) + '-' + pad(t.getDate()));
+    }
+    return out;
+  }
+  var WEEK_MDS = weekDays();
+
+  function stageTop(meta, list){
+    var acts = {}; list.forEach(function(p){ acts[p.year] = 1; });
+    var nActs = Object.keys(acts).length;
+    var stats = (meta.range ? meta.range + ' · ' : '') +
+      (nActs ? nActs + (nActs > 1 ? ' Acts' : ' Act') + ' · ' : '') +
+      list.length + (list.length === 1 ? ' Scene' : ' Scenes');
+    var h = '<div class="st-top">';
+    h += '<span class="st-k">Programme</span><span class="st-rule"></span>';
+    h += '<span class="st-mode">' + meta.label + '</span>';
+    h += '</div>';
+    h += '<div class="st-sub"><span class="st-stats">' + stats + '</span>';
+    if(meta.mode === 'random') h += '<button class="st-redraw" id="redrawBtn">↻ Draw Again</button>';
+    h += '</div>';
+    return h;
+  }
+
+  function scheduleHTML(){
+    var DOW = ['MON','TUE','WED','THU','FRI','SAT','SUN'];
+    var h = '<div class="sched">';
+    h += '<div class="sched-k"><span>Schedule</span><span>' + mdDot(WEEK_MDS[0]) + ' — ' + mdDot(WEEK_MDS[6]) + '</span></div>';
+    h += '<div class="sched-grid">';
+    WEEK_MDS.forEach(function(md, i){
+      var c = (byMD[md] || []).filter(function(p){ return p.year < yyyy; }).length;
+      h += '<div class="sday' + (c ? ' has' : '') + (md === todayMD ? ' today' : '') + '"' +
+           (c ? ' data-day="' + md + '"' : '') + '>';
+      h += '<span class="dow">' + DOW[i] + '</span>';
+      h += '<span class="md">' + mdDot(md) + '</span>';
+      h += '<span class="cnt">' + (c || '–') + '</span>';
+      h += '</div>';
+    });
+    h += '</div></div>';
+    return h;
+  }
+
+  function sceneHTML(p, idx){
+    var has = p.photos && p.photos.length;
+    var h = '<article class="scene" data-md="' + p.md + '">';
+    h += '<div class="sc-top"><span class="sc-no">SCENE NO. ' + pad(idx + 1) + '</span><span class="sc-rule"></span>' +
+         '<span class="sc-when">' + mdDot(p.md) + ' · ' + p.time + '</span></div>';
+    if(p.body) h += '<p class="sc-text' + (p.body.length > 300 ? ' clamp' : '') + '">' + esc(p.body) + '</p>';
+    if(p.body && p.body.length > 300) h += '<button class="sc-more" data-more>Read more</button>';
+    if(has){
+      var n = p.photos.length;
+      var cap = n <= 4 ? n : 4;
+      var layout = n === 1 ? 'n1' : n === 2 ? 'n2' : n === 3 ? 'n3' : 'n4';
+      h += '<div class="stills ' + layout + '">';
+      p.photos.slice(0,cap).forEach(function(src, i){
+        var more = (i === cap - 1 && n > cap) ? '<span class="cnt">+' + (n - cap) + '</span>' : '';
+        h += '<button class="still" data-src="' + esc(src) + '"><img src="' + src + '" alt="" loading="lazy" referrerpolicy="no-referrer" />' + more + '</button>';
+      });
+      h += '</div>';
+    }
+    h += '<div class="sc-foot">';
+    if(p.rt) h += '<span class="sc-rt">RT @' + esc(p.rt) + '</span>';
+    if(p.tag) h += '<span class="sc-rt">' + esc(tagEn(p.tag)) + '</span>';
+    h += '<span class="sc-mood">' + esc(moodEn(p.mood)) + '</span>';
+    h += '<a class="sc-link" href="' + p.url + '" target="_blank" rel="noopener">View on X ↗</a>';
+    h += '</div>';
+    h += '</article>';
+    return h;
+  }
+
+  function actHTML(y, posts, idx){
+    var h = '<section class="act">';
+    h += '<div class="act-head">';
+    h += '<span class="act-no">' + actNo(idx + 1) + '</span>';
+    h += '<span class="act-year">' + y + '</span>';
+    h += '<span class="act-ago">' + agoOf(y) + '</span>';
+    h += '<span class="act-cnt">' + posts.length + (posts.length === 1 ? ' Scene' : ' Scenes') + '</span>';
+    h += '</div>';
+    posts.forEach(function(p, i){ h += sceneHTML(p, i); });
+    h += '</section>';
+    return h;
+  }
+
+  function nearbyHTML(excludeMds, refMd){
+    refMd = refMd || todayMD;
+    var scored = [];
+    Object.keys(byMD).forEach(function(k){
+      if(excludeMds.indexOf(k) > -1) return;
+      var hasPast = byMD[k].some(function(p){ return p.year < yyyy; });
+      if(!hasPast) return;
+      scored.push({md:k, diff:Math.abs(diffDays(refMd, k))});
+    });
+    scored.sort(function(a,b){ return a.diff - b.diff; });
+    var picked = [], used = {};
+    scored.forEach(function(s){
+      if(picked.length >= 3 || used[s.md]) return;
+      used[s.md] = 1; picked.push(s);
+    });
+    if(!picked.length) return '';
+    var h = '<div class="near"><div class="near-k">Nearby Scenes</div><div class="near-chips">';
+    picked.forEach(function(s){
+      h += '<button class="nchip" data-jump="' + s.md + '">' + mdDot(s.md) + '<span>' + (s.diff === 0 ? 'Same Day' : Math.abs(s.diff) + 'D ' + (s.diff > 0 ? 'Ago' : 'Before')) + '</span></button>';
+    });
+    h += '</div></div>';
+    return h;
+  }
+
+  function buildStage(list, meta){
+    var html = stageTop(meta, list);
+    if(meta.mode === 'week') html += scheduleHTML();
+
+    if(!list.length){
+      var rng = meta.range || '—';
+      html += '<div class="sc-empty"><div class="se-k">No Scene</div><div class="se-md' + (rng.length > 9 ? ' sm' : '') + '">' + rng + '</div></div>';
+      html += nearbyHTML(meta.mds || [], (meta.mds || [])[0]);
+    } else {
+      var byYear = {};
+      list.forEach(function(p){ (byYear[p.year] = byYear[p.year] || []).push(p); });
+      var ai = 0;
+      Object.keys(byYear).map(Number).sort(function(a,b){ return a-b; }).forEach(function(y){
+        var arr = byYear[y].sort(function(a,b){
+          if(a.date !== b.date) return a.date < b.date ? -1 : 1;
+          if(a.time !== b.time) return a.time < b.time ? -1 : 1;
+          return 0;
+        });
+        html += actHTML(y, arr, ai++);
+      });
+      if(list.length <= 2 && meta.mode !== 'random'){
+        html += nearbyHTML(meta.mds || [], (meta.mds || [])[0]);
+      }
+    }
+
+    host.innerHTML = html;
+    bindStage();
+  }
+
+  function bindStage(){
+    host.querySelectorAll('.still').forEach(function(b){
+      b.addEventListener('click', function(){ lightbox(b.getAttribute('data-src')); });
+    });
+    host.querySelectorAll('[data-more]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var t = b.previousElementSibling;
+        if(!t) return;
+        t.classList.toggle('clamp');
+        b.textContent = t.classList.contains('clamp') ? 'Read more' : 'Show less';
+      });
+    });
+    host.querySelectorAll('[data-jump]').forEach(function(b){
+      b.addEventListener('click', function(){
+        var md = b.getAttribute('data-jump');
+        $('#datePick').value = yyyy + '-' + md;
+        setActiveChip(null);
+        renderDate(md);
+      });
+    });
+    host.querySelectorAll('.sday.has').forEach(function(cell){
+      cell.addEventListener('click', function(){
+        var md = cell.getAttribute('data-day');
+        var el = host.querySelector('.scene[data-md="' + md + '"]');
+        if(!el) return;
+        var y = el.getBoundingClientRect().top + window.pageYOffset - 84;
+        window.scrollTo({top: y, behavior: 'smooth'});
+        el.classList.add('lit');
+        setTimeout(function(){ el.classList.remove('lit'); }, 1600);
+      });
+    });
+    var rd = $('#redrawBtn');
+    if(rd) rd.addEventListener('click', function(){ renderRandom(true); });
+  }
+
+  function renderDate(md){
+    state.mode = 'date';
+    buildStage(collect([md]), {mode:'date', label:'Date', range:mdDot(md), mds:[md]});
+  }
+  function renderToday(){
+    state.mode = 'today';
+    buildStage(collect([todayMD]), {mode:'today', label:'Today', range:mdDot(todayMD), mds:[todayMD]});
+  }
+  function renderWeek(){
+    state.mode = 'week';
+    buildStage(collect(WEEK_MDS), {mode:'week', label:'This Week', range:mdDot(WEEK_MDS[0]) + ' — ' + mdDot(WEEK_MDS[6]), mds:WEEK_MDS});
+  }
+  function renderYesterday(){
+    state.mode = 'yesterday';
+    var d = new Date(yyyy, mm-1, dd-1);
+    var md = pad(d.getMonth()+1) + '-' + pad(d.getDate());
+    buildStage(collect([md]), {mode:'yesterday', label:'Yesterday', range:mdDot(md), mds:[md]});
+  }
+
+  var lastRandom = null;
+  function renderRandom(redraw){
+    state.mode = 'random';
+    if(!PAST.length){ buildStage([], {mode:'random', label:'Random', range:'—', mds:[]}); return; }
+    var p = null, guard = 0;
+    do {
+      p = PAST[Math.floor(Math.random()*PAST.length)];
+      guard++;
+    } while(redraw && lastRandom && p.id === lastRandom.id && guard < 60);
+    lastRandom = p;
+    $('#datePick').value = p.date;
+    buildStage([p], {mode:'random', label:'Random', range:fmt(p.date), mds:[p.md]});
+  }
+
+  /* ---------- chips ---------- */
+  var CHIPS = [
+    {key:'today',     label:'Today',     run:function(){ $('#datePick').value = todayKey; renderToday(); }},
+    {key:'week',      label:'This Week', run:function(){ $('#datePick').value = todayKey; renderWeek(); }},
+    {key:'yesterday', label:'Yesterday', run:function(){ var d = new Date(yyyy, mm-1, dd-1); $('#datePick').value = yyyy + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate()); renderYesterday(); }},
+    {key:'random',    label:'Random',    run:function(){ renderRandom(true); }}
+  ];
+  var chipsHost = $('#dayChips');
+
+  function setActiveChip(key){
+    chipsHost.querySelectorAll('.chip').forEach(function(x){
+      x.classList.toggle('on', x.getAttribute('data-key') === key);
+    });
+  }
+
+  CHIPS.forEach(function(c){
+    var b = document.createElement('button');
+    b.className = 'chip';
+    b.setAttribute('data-key', c.key);
+    b.textContent = c.label;
+    b.addEventListener('click', function(){
+      setActiveChip(c.key);
+      c.run();
+    });
+    chipsHost.appendChild(b);
+  });
+
+  var dp = $('#datePick');
+  dp.value = todayKey;
+  dp.max = todayKey;
+  dp.addEventListener('change', function(){
+    if(!dp.value) return;
+    setActiveChip(null);
+    renderDate(dp.value.slice(5));
+  });
+
+  function diffDays(a, b){
+    var ya = 2000, da = new Date(ya, a.slice(0,2)*1-1, a.slice(3,5)*1);
+    var db = new Date(ya, b.slice(0,2)*1-1, b.slice(3,5)*1);
+    var d = ( db - da ) / 86400000;
+    if(d > 182) d -= 365;
+    if(d < -182) d += 365;
+    return d;
+  }
+
+  /* ---------- boot ---------- */
+  setActiveChip('today');
+  renderToday();
+
+})();
+</script>
+</body>
+</html>
