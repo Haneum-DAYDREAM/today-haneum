@@ -8,7 +8,7 @@
 - v3의 딥 에스프레소/차콜 블랙(`#0b0809`) 무대와 **버건디 벨벳 발란스·커튼 드레이프**는 그대로 두고, 타이포그래피와 정보 구조만 다듬었습니다.
 - 팔레트: 벨벳 `#6d1726` / 앤틱 골드 `#d4af6a`·`#b89146` / 빈티지 아이보리 `#f4ede0` / 잉크 `#2a1d18`.
 - 서체 조합
-  - 라틴 디스플레이/세리프: **Fraunces** — 히어로 `TODAY HANEUM`·`ACT 2023` 연도는 700 Bold, `3 Years Ago`는 italic 500
+  - 라틴 디스플레이/세리프: **DM Serif Display** — 히어로 `TODAY HANEUM`·`ACT 2023` 연도, `3 Years Ago`는 이탤릭(`font-style: italic`)
   - 지문·크레딧·버튼·칩: **IBM Plex Mono**
   - 한글 게시물 원문: **Noto Sans KR 300**(본문) / 400(강조) — 나눔명조는 완전히 제거
 - UI는 전부 영문입니다. 한글은 X 게시물 원문(대사)에만 남습니다. 태그 라벨은 영문으로 매핑합니다.
@@ -26,7 +26,7 @@
 | `index.html` | 화면 전체 (HTML + CSS + JS 한 파일) |
 | `data.js` | 수집한 게시물 583개 (`window.HANEUM_DATA`) |
 | `data.json` | 같은 데이터의 JSON 원본 (빌드·검수용) |
-| `crawl/` | 게시물 다시 모을 때 쓰는 수집 스크립트, `verify_v6.py`(Fraunces·v6 검수), `verify_v4.py`·`verify_v3.py`·`test_v2.py`(이전 버전 검수) |
+| `crawl/` | 게시물 다시 모을 때 쓰는 수집 스크립트, `verify_v6.py`(v6 검수), `verify_v4.py`·`verify_v3.py`·`test_v2.py`(이전 버전 검수) |
 | `docs/collection-notes.md` | 수집 방법·한계·보완 기록 |
 
 ## 기능 — 🎭 ARCHIVE ON STAGE (Digital Theatre)
