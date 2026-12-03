@@ -283,8 +283,6 @@
   }
 
   .sc-foot{display:flex;align-items:center;gap:12px;margin-top:11px;flex-wrap:wrap}
-  .sc-mood{font-family:var(--serif);font-style:italic;font-weight:500;font-size:9.5px;letter-spacing:.04em;color:#6e5a46}
-  .sc-mood::before{content:'— '}
   .sc-link{font-family:var(--mono);font-size:8px;font-weight:500;letter-spacing:.12em;color:#6b1d28;border-bottom:1px solid rgba(107,29,40,.45);padding-bottom:1px;white-space:nowrap;text-transform:uppercase}
   .sc-rt{
     font-family:var(--mono);font-size:7px;letter-spacing:.12em;text-transform:uppercase;color:#7a5a2a;
@@ -636,16 +634,6 @@
   function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
   /* ---------- stage labels in English ---------- */
-  var MOOD_EN = {
-    '반짝이는 무대':'A Glittering Stage', '느린 하루':'A Slow Day', '다정한 하루':'A Tender Day',
-    '맑은 하루':'A Clear Day', '담백한 하루':'A Plain Day', '설레는 하루':'A Thrilling Day',
-    '한음이 같은 하루':"Haneum's Kind of Day", '차분한 안내':'A Quiet Notice', '조용한 하루':'A Quiet Day',
-    '두근거리는 하루':'A Pounding Day', '기록하는 하루':'A Day on Record', '움직이는 하루':'A Moving Day',
-    '반짝이는 하루':'A Sparkling Day', '행복한 하루':'A Happy Day', '노래하는 하루':'A Singing Day',
-    '달콤한 하루':'A Sweet Day', '몽글한 하루':'A Soft Day', '꿈결 같은 하루':'A Dreamlike Day',
-    '겨울 같은 하루':'A Winter Day', '그리운 하루':'A Longing Day', '햇살 같은 하루':'A Sunlit Day'
-  };
-  function moodEn(m){ var k = (m||'').trim(); return MOOD_EN[k] || k; }
   var TAG_EN = {'📢':'Notice','📣':'Event','⏰':'Reminder','📺':'Video','🎁':'Gift','여보세요':'Hello'};
   function tagEn(t){ var k = (t||'').trim(); return TAG_EN[k] || k; }
 
@@ -737,7 +725,6 @@
     h += '<div class="sc-foot">';
     if(p.rt) h += '<span class="sc-rt">RT @' + esc(p.rt) + '</span>';
     if(p.tag) h += '<span class="sc-rt">' + esc(tagEn(p.tag)) + '</span>';
-    h += '<span class="sc-mood">' + esc(moodEn(p.mood)) + '</span>';
     h += '<a class="sc-link" href="' + p.url + '" target="_blank" rel="noopener">View on X ↗</a>';
     h += '</div>';
     h += '</article>';
