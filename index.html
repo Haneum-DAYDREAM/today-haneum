@@ -857,13 +857,6 @@
     state.mode = 'week';
     buildStage(collect(WEEK_MDS), {mode:'week', label:'This Week', range:mdDot(WEEK_MDS[0]) + ' — ' + mdDot(WEEK_MDS[6]), mds:WEEK_MDS});
   }
-  function renderYesterday(){
-    state.mode = 'yesterday';
-    var d = new Date(yyyy, mm-1, dd-1);
-    var md = pad(d.getMonth()+1) + '-' + pad(d.getDate());
-    buildStage(collect([md]), {mode:'yesterday', label:'Yesterday', range:mdDot(md), mds:[md]});
-  }
-
   var lastRandom = null;
   function renderRandom(redraw){
     state.mode = 'random';
@@ -882,7 +875,6 @@
   var CHIPS = [
     {key:'today',     label:'Today',     run:function(){ $('#datePick').value = todayKey; renderToday(); }},
     {key:'week',      label:'This Week', run:function(){ $('#datePick').value = todayKey; renderWeek(); }},
-    {key:'yesterday', label:'Yesterday', run:function(){ var d = new Date(yyyy, mm-1, dd-1); $('#datePick').value = yyyy + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate()); renderYesterday(); }},
     {key:'random',    label:'Random',    run:function(){ renderRandom(true); }}
   ];
   var chipsHost = $('#dayChips');
