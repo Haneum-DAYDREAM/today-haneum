@@ -656,7 +656,8 @@
     return h.split('.')[0].toUpperCase();
   }
   function thumbHost(p){
-    var byThumb = hostKey(p.thumb || p.card);
+    var t = p.thumb || p.card || '';
+    var byThumb = /twimg\.com/.test(t) ? '' : hostKey(t);
     return byThumb || hostKey(p.link || p.url);
   }
 
